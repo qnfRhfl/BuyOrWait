@@ -1,0 +1,5 @@
+flask>=3.0
+requests>=2.31
+beautifulsoup4>=4.12
+# Replit 배포용 웹 서버 (Windows 에서는 돌지 않아서 PC 에는 설치하지 않는다)
+gunicorn>=22.0; platform_system != "Windows"

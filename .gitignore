@@ -1,0 +1,28 @@
+# ITAD API 키, 받아 온 가격 기록과 게임 정보는 GitHub에 올리지 않는다
+itad_key.txt
+itad_cache.db
+info_cache.db
+
+# 파이썬, PyCharm 이 만드는 파일
+__pycache__/
+.idea/
+.venv/
+venv/
+
+# Claude 가 보내 준 zip, 미리보기 이미지
+Claude outputs/
+
+# 자동 수집 기록 (crawl/daily.py)
+logs/
+
+# 모은 데이터. 90MB 가 넘고 가격을 새로고침할 때마다 커져서
+# GitHub 파일 제한(100MB)에 걸린다. 구글 드라이브, USB, GitHub 릴리스 첨부로 따로 옮긴다.
+salkka.db
+review_texts.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# 배포용 데이터를 만들거나 풀 때 잠깐 생기는 파일 (deploy/salkka.db.gz 는 올린다)
+deploy/*.tmp.db
+salkka.db.unpacking
