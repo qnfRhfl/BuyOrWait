@@ -2,7 +2,8 @@
 # 처음 켤 때 deploy/salkka.db.gz 를 풀어 salkka.db 를 만든다 (몇 초).
 entrypoint = "app.py"
 modules = ["python-3.11"]
-run = "python app.py"
+# 패키지가 없으면 먼저 설치하고 켠다 (이미 있으면 몇 초 만에 넘어감)
+run = ["sh", "-c", "pip install -q -r requirements.txt && python app.py"]
 
 [deployment]
 deploymentTarget = "cloudrun"
