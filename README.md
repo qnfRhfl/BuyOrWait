@@ -6,7 +6,7 @@
 | | |
 |---|---|
 | 배포 주소 | https://buy-or-wait.replit.app |
-| 시연 영상 | (YouTube 링크 추가 예정) |
+| 시연 영상 | https://youtu.be/FsUt_YTGryc (1분 59초) |
 | 저장소 | https://github.com/qnfRhfl/BuyOrWait |
 | 과목 | 2026학년도 2학기 캡스톤프로젝트3 (바이브 코딩) |
 | 만든 사람 | 김의진 (신구대학교 AI 소프트웨어 개발 전공) |
@@ -291,7 +291,7 @@ BuyOrWait/
 
 ### 2.8 시연 영상
 
-(YouTube 링크 추가 예정)
+https://youtu.be/FsUt_YTGryc (1분 59초, 자막 포함)
 
 첫 화면 → 카드의 판단 → 지금 구매만 보기 → 모아보기 '한국 평가가 더 낮음' → 자세히 보기(할인 기록, 불만 분석) → 검색 → 찜과 소식 알림 순서로 보여 준다.
 
